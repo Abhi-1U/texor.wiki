@@ -1,3 +1,5 @@
+## Table handling
+
 Tables are commonly used in articles to display data in a tabular format. However, there are differences in the way tables are handled by LaTeX and HTML. 
 
 LaTeX tables have more customization and are usually optimized for printing, whereas the web articles need tables optimized for varying sizes of media. 
@@ -25,6 +27,8 @@ EXAMPLE & $X$  & & $Y$ & \\
 \label{table1} \caption{An Example Table}
 \end{table}
 ```
+
+## `Kable()` tables
 
 In newer versions^[Version 1.5.0 and above] of the `texor` package, the default tables generated are included using `kable()` function. The data is stored within a csv file and has support for multiple data/object types. However there are some limitations with handling a wide variety of tables available in LaTeX. Hence, in case the `texor` package recognizes some complex table, in order to retain the table structure and preserve the data in the article, the package will fallback to simpler markdown tables for the rest of the document. 
 
