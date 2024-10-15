@@ -28,7 +28,7 @@ EXAMPLE & $X$  & & $Y$ & \\
 \end{table}
 ```
 
-## `Kable()` tables
+## `kable()` tables
 
 In newer versions^[Version 1.5.0 and above] of the `texor` package, the default tables generated are included using `kable()` function. The data is stored within a csv file and has support for multiple data/object types. However there are some limitations with handling a wide variety of tables available in LaTeX. Hence, in case the `texor` package recognizes some complex table, in order to retain the table structure and preserve the data in the article, the package will fallback to simpler markdown tables for the rest of the document. 
 
