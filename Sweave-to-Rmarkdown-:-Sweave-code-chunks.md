@@ -16,11 +16,12 @@ The above Sweave code block would be converted to
 
 
 ```` r
-`r ''````{r test}
+```{r test}
 1+1
 rnorm(30)
 ```
 ````
+
 
 Similarly inline code express in Sweave defined by `\Sexpr{'0.6'}` will be transformed to ``` ` r '0.6'` ```
 
