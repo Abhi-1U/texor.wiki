@@ -2,14 +2,13 @@ Images are an essential component in any article, However due to the differences
 for various graphic formats between LaTeX and markdown/HTML we need to fallback on raster graphics.
 
 
-|Graphics.Format |LaTeX    |Markdown |RMarkdown                   |HTML     |
-|:---------------|:--------|:--------|:---------------------------|:--------|
-|PNG             |&#10003; |&#10003; |&#10003;                    |&#10003; |
-|JPG             |&#10003; |&#10003; |&#10003;                    |&#10003; |
-|PDF             |&#10003; |&#10007; |&#10007;                    |&#10007; |
-|SVG             |&#10007; |&#10003; |&#10003;                    |&#10003; |
-|Tikz            |&#10003; |&#10007; |&#10003;(using tikz engine) |&#10007; |
-|Algorithm       |&#10003; |&#10007; |&#10007;                    |&#10007; |
+|Graphics.Format |LaTeX    |Markdown |RMarkdown                   |Texor Compatibility          |
+|:---------------|:--------|:--------|:---------------------------|:----------------------------|
+|PNG             |&#10003; |&#10003; |&#10003;                    |&#10003;                     |
+|JPG             |&#10003; |&#10003; |&#10003;                    |&#10003;                     |
+|PDF             |&#10003; |&#10007; |&#10007;                    |&#10003;(after rasterization)|
+|Tikz            |&#10003; |&#10007; |&#10003;(using tikz engine) |&#10003;(after rasterization)|
+|Algorithm       |&#10003; |&#10007; |&#10007;                    |&#10003; (using pseudocodejs)|
 
 Table 1 : Image Format support in various Markup/Typesetting Languages
 
